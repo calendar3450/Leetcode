@@ -103,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0621-task-scheduler](https://github.com/calendar3450/Leetcode/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/calendar3450/Leetcode/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/calendar3450/Leetcode/tree/main/0692-top-k-frequent-words/) | Medium |
+| [0695-max-area-of-island](https://github.com/calendar3450/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/calendar3450/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [0739-daily-temperatures](https://github.com/calendar3450/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/calendar3450/Leetcode/tree/main/0766-toeplitz-matrix/) | Easy |
@@ -148,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0240-search-a-2d-matrix-ii](https://github.com/calendar3450/Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/calendar3450/Leetcode/tree/main/0463-island-perimeter/) | Easy |
 | [0498-diagonal-traverse](https://github.com/calendar3450/Leetcode/tree/main/0498-diagonal-traverse/) | Medium |
+| [0695-max-area-of-island](https://github.com/calendar3450/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/calendar3450/Leetcode/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0994-rotting-oranges](https://github.com/calendar3450/Leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/calendar3450/Leetcode/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
@@ -233,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/calendar3450/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/calendar3450/Leetcode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0463-island-perimeter](https://github.com/calendar3450/Leetcode/tree/main/0463-island-perimeter/) | Easy |
+| [0695-max-area-of-island](https://github.com/calendar3450/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/calendar3450/Leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -278,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/calendar3450/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0322-coin-change](https://github.com/calendar3450/Leetcode/tree/main/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/calendar3450/Leetcode/tree/main/0463-island-perimeter/) | Easy |
+| [0695-max-area-of-island](https://github.com/calendar3450/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/calendar3450/Leetcode/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0994-rotting-oranges](https://github.com/calendar3450/Leetcode/tree/main/0994-rotting-oranges/) | Medium |
 ## Greedy
@@ -367,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/calendar3450/Leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/calendar3450/Leetcode/tree/main/0695-max-area-of-island/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
